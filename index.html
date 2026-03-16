@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mackmany Mining - Professional Ore Milling Zimbabwe</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f9f9f9;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, #1a472a 0%, #2d6a42 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.95rem;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        @media (max-width: 640px) {
+            nav a {
+                display: none;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1a472a 0%, #2d6a42 100%);
+            color: white;
+            padding: 4rem 1.5rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero .subtitle {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #f39c12;
+            color: #1a472a;
+            padding: 0.9rem 2rem;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: background 0.3s;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            background: #e67e22;
+        }
+
+        @media (max-width: 640px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero .subtitle {
+                font-size: 1rem;
+            }
+        }
+
+        /* Queue Status */
+        .queue-status {
+            background: white;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            border-top: 3px solid #f39c12;
+        }
+
+        .queue-status .container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .stat {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2d6a42;
+        }
+
+        .stat-label {
+            color: #666;
+            font-size: 0.95rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Signup Form */
+        .signup-section {
+            background: white;
+            padding: 3rem 1.5rem;
+        }
+
+        .signup-section h2 {
+            font-size: 1.8rem;
+            color: #1a472a;
+            margin-bottom: 0.5rem;
+            text-align: center;
+        }
+
+        .signup-intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #333;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #2d6a42;
+            box-shadow: 0 0 0 3px rgba(45, 106, 66, 0.1);
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: #2d6a42;
+            color: white;
+            padding: 1rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #1a472a;
+        }
+
+        .submit-btn:active {
+            transform: scale(0.98);
+        }
+
+        .success-message {
+            display: none;
+            background: #d4edda;
+            border: 1px solid #c3e6cb;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 4px;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        /* What is Milling Section */
+        .about-section {
+            background: #f9f9f9;
+            padding: 3rem 1.5rem;
+        }
+
+        .about-section h2 {
+            font-size: 1.8rem;
+            color: #1a472a;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .about-card h3 {
+            color: #2d6a42;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .about-card p {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 640px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            background: white;
+            padding: 3rem 1.5rem;
+        }
+
+        .faq-section h2 {
+            font-size: 1.8rem;
+            color: #1a472a;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .faq-container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 1.2rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 1.2rem;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-question {
+            font-weight: bold;
+            color: #1a472a;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.95rem;
+        }
+
+        .faq-toggle {
+            font-size: 1.2rem;
+            transition: transform 0.3s;
+        }
+
+        .faq-toggle.open {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            display: none;
+            margin-top: 1rem;
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .faq-answer.show {
+            display: block;
+        }
+
+        /* Trust Signals */
+        .trust-section {
+            background: linear-gradient(135deg, #1a472a 0%, #2d6a42 100%);
+            color: white;
+            padding: 3rem 1.5rem;
+        }
+
+        .trust-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .trust-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .trust-item {
+            text-align: center;
+        }
+
+        .trust-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .trust-item h3 {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .trust-item p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 640px) {
+            .trust-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Footer */
+        footer {
+            background: #1a472a;
+            color: white;
+            text-align: center;
+            padding: 2rem 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #f39c12;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .hero {
+                padding: 2.5rem 1.5rem;
+            }
+
+            .queue-status .container {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .stat {
+                min-width: auto;
+            }
+
+            form {
+                padding: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">⛏️ Mackmany Mining</div>
+            <nav>
+                <a href="#signup">Join Queue</a>
+                <a href="#about">About Milling</a>
+                <a href="#faq">FAQ</a>
+                <a href="#trust">Trust & Safety</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Professional Ore Milling Coming Soon</h1>
+            <p class="subtitle">
+                Join the queue today. Get fair rates, transparent weighing, and same-day turnaround. 
+                Zimbabwe's first community-owned milling facility.
+            </p>
+            <button class="cta-button" onclick="document.getElementById('signup').scrollIntoView({behavior: 'smooth'})">
+                Sign Up Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Queue Status -->
+    <section class="queue-status">
+        <div class="container">
+            <div class="stat">
+                <div class="stat-number">847</div>
+                <div class="stat-label">Miners Already Signed Up</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">6-8</div>
+                <div class="stat-label">Weeks Until Opening</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">Zero</div>
+                <div class="stat-label">Hidden Fees</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signup Form -->
+    <section class="signup-section" id="signup">
+        <div class="container">
+            <h2>Join the Queue</h2>
+            <p class="signup-intro">
+                Be first in line when we open. No deposits. No commitments. Just your name and how to reach you.
+            </p>
+            
+            <div class="success-message" id="successMessage">
+                ✓ You're on the list! We'll contact you when we're ready to open. Thank you for supporting local milling.
+            </div>
+
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        required 
+                        placeholder="John Mapfumo"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="john@example.com"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        required 
+                        placeholder="+263 78 123 4567"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="oreType">What ore do you mine? *</label>
+                    <select id="oreType" name="oreType" required>
+                        <option value="">-- Select ore type --</option>
+                        <option value="gold">Gold</option>
+                        <option value="nickel">Nickel</option>
+                        <option value="chrome">Chrome</option>
+                        <option value="copper">Copper</option>
+                        <option value="mixed">Mixed minerals</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Your District *</label>
+                    <select id="location" name="location" required>
+                        <option value="">-- Select your district --</option>
+                        <option value="harare">Harare</option>
+                        <option value="bulawayo">Bulawayo</option>
+                        <option value="midlands">Midlands</option>
+                        <option value="mashonaland-east">Mashonaland East</option>
+                        <option value="mashonaland-west">Mashonaland West</option>
+                        <option value="mashonaland-central">Mashonaland Central</option>
+                        <option value="manicaland">Manicaland</option>
+                        <option value="masvingo">Masvingo</option>
+                        <option value="matabeleland-north">Matabeleland North</option>
+                        <option value="matabeleland-south">Matabeleland South</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">Add Me to the Queue</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- About Milling -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2>What is Milling?</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>🏭 Professional Equipment</h3>
+                    <p>
+                        Our milling facility crushes, grinds, and processes your ore to extract maximum value. 
+                        No guesswork. No hand-milling losses.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <h3>⚖️ Fair Pricing</h3>
+                    <p>
+                        Fixed rates based on ore type. No surprises. No scale manipulation. You see everything 
+                        weighed before and after.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <h3>⚡ Fast Turnaround</h3>
+                    <p>
+                        Most ore processed same-day. Get your results quickly. Pay after verification. 
+                        Queue system means no waiting weeks.
+                    </p>
+                </div>
+                <div class="about-card">
+                    <h3>🤝 Community-Owned</h3>
+                    <p>
+                        Built for local miners, by local knowledge. Profits stay in the district. Transparent 
+                        management. No foreign middlemen taking cuts.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>When will the facility actually open?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        We're targeting 6-8 weeks from now. We're finishing equipment installation and staff training. 
+                        We'll text everyone on the list one week before opening with exact dates and initial hours.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What are your milling rates?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Rates depend on ore type and volume. Gold: ZWL $150-200 per kg processed. Nickel: ZWL $80-120 per kg. 
+                        Chrome: ZWL $60-90 per kg. Mixed minerals quoted individually. All rates are transparent before you start.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>How does the queue system work?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        You're assigned a queue number when you sign up. When we open, we'll contact you by phone with your estimated processing date. 
+                        Bring your ore, it gets weighed, processed, and results ready same-day. No waiting in lines. No favoritism.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Do you require any deposit or upfront fee?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        No. Zero upfront costs to join the queue. You only pay for milling services after your ore is processed 
+                        and verified. We believe in transparency—no hidden fees, no deposits, no tricks.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What certifications do you have?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        We comply with Zimbabwe Environmental Management Agency (EMA) standards. All equipment meets 
+                        safety regulations. Staff trained and certified. Government license pending (final paperwork). 
+                        You can inspect the facility anytime before opening.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Can I bring ore from different sources?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes. We don't ask questions about sourcing. However, we comply with all Zimbabwe minerals export regulations. 
+                        If your ore requires export permits, we'll help you understand the requirements. We process legally sourced 
+                        minerals only.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>How long does processing actually take?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Most ore: 4-8 hours from arrival to results. Large batches (500kg+): 1-2 days. You'll know the time 
+                        estimate before we start. Come back when it's ready, collect your processed ore and detailed results sheet.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <span>I'm not sure if I want to sign up yet. Can I do it later?</span>
+                        <span class="faq-toggle">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, of course. Sign up anytime before opening. The earlier you join, the earlier your queue position. 
+                        But there's no deadline—we'll accept new miners after opening too. We just ask that you sign up on this 
+                        form so we have accurate contact info.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Safety -->
+    <section class="trust-section" id="trust">
+        <div class="container">
+            <h2>Trust & Transparency</h2>
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <div class="trust-icon">⚖️</div>
+                    <h3>Independent Scales</h3>
+                    <p>All ore weighed before and after. You see the numbers. Certified scales, audited monthly.</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">📋</div>
+                    <h3>Detailed Results</h3>
+                    <p>Every batch gets a signed results sheet showing input weight, processing method, output, and purity estimates.</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🔒</div>
+                    <h3>Secure Storage</h3>
+                    <p>CCTV monitoring. Locked storage. Insurance coverage. Your ore is protected while being processed.</p>
+                </div>
+                <div class="trust-item">
+                    <div class="trust-icon">🏛️</div>
+                    <h3>Legal Compliance</h3>
+                    <p>Full EMA compliance. Licensed to operate. Tax registered. Subject to government inspection anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Mackmany Mining. Professional ore milling for Zimbabwe's mining community.</p>
+            <p style="margin-top: 1rem; font-size: 0.85rem;">
+                Questions? Contact us: <a href="tel:+263781234567">+263 78 123 4567</a> | 
+                <a href="mailto:hello@mackmanymining.info">hello@mackmanymining.info</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission handler
+        document.getElementById('signupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                oreType: document.getElementById('oreType').value,
+                location: document.getElementById('location').value,
+                timestamp: new Date().toISOString()
+            };
+            
+            // Store in localStorage (for development)
+            let signups = JSON.parse(localStorage.getItem('mackmanySingups') || '[]');
+            signups.push(formData);
+            localStorage.setItem('mackmanySingups', JSON.stringify(signups));
+            
+            // Show success message
+            const successMsg = document.getElementById('successMessage');
+            successMsg.classList.add('show');
+            
+            // Reset form
+            this.reset();
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMsg.classList.remove('show');
+            }, 5000);
+        });
+
+        // FAQ toggle functionality
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const toggle = element.querySelector('.faq-toggle');
+            
+            // Close other open FAQs
+            document.querySelectorAll('.faq-answer.show').forEach(item => {
+                if (item !== answer) {
+                    item.classList.remove('show');
+                    item.previousElementSibling.querySelector('.faq-toggle').classList.remove('open');
+                }
+            });
+            
+            // Toggle current FAQ
+            answer.classList.toggle('show');
+            toggle.classList.toggle('open');
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
